@@ -87,7 +87,7 @@ Six owner-provided fine-tuned outputs from Colab Tesla T4 runs are recorded in [
 
 ## Model
 
-[ShopNote POS Transaction Parser v2 on ModelScope](https://modelscope.ai/models/harisabid200/shopnote_pos_transaction_parser)
+[ShopNote POS Transaction Parser on Hugging Face](https://huggingface.co/harisabid200/shopnote-pos-transaction-parser)
 
 This is a LoRA adapter and must be loaded on top of Qwen/Qwen3-1.7B.
 

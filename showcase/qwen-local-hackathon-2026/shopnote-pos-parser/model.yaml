@@ -15,7 +15,7 @@ dataset:
   description: "Synthetic English, Urdu-script, and Roman Urdu shop and wholesale notes with JSON labels. No real business records were used. After duplicate-prompt removal: 819 train, 99 validation, and 101 held-out examples. The raw v2 train CSV had 869 rows."
   size: 1019
   link: "https://www.kaggle.com/datasets/harisabid200/new-dataset-qwen"
-model_link: "https://modelscope.ai/models/harisabid200/shopnote_pos_transaction_parser"
+model_link: "https://huggingface.co/harisabid200/shopnote-pos-transaction-parser"
 quantization: "4-bit NF4 QLoRA during Colab training and T4 inference; Windows CPU script loads float32."
 runtime: "transformers"
 hardware_tested: "Google Colab Tesla T4; training peak allocated GPU memory 3.21 GiB; training time 2358.9 seconds."
