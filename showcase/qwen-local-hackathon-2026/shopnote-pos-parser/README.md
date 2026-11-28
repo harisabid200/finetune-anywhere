@@ -41,6 +41,10 @@ The adapter is not a complete model. It needs the Qwen3-1.7B base model files al
 
 Use `run_pos_offline.py` with an `offline_bundle/base_model` and `offline_bundle/adapter` layout; see [`RUN_LOCAL.md`](RUN_LOCAL.md). The Windows CPU attempt on an 8 GB RAM laptop did not complete, so this hardware is not claimed as supported. The verified hardware is the Colab Tesla T4 listed above.
 
+## Additional manual checks
+
+Six owner-provided fine-tuned outputs are recorded in [`MANUAL_TESTS.md`](MANUAL_TESTS.md). The examples show credit-sale and stock-receipt extraction, and also important mistakes: the model invented supplier names in two notes and classified an electricity bill as a supplier payment. These are fine-tuned-only smoke tests, not the required same-prompt base-versus-tuned held-out comparison.
+
 ## Model
 
 [ShopNote POS Transaction Parser v2 on ModelScope](https://modelscope.ai/models/harisabid200/shopnote_pos_transaction_parser)
