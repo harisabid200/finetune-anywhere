@@ -20,6 +20,37 @@ hardware_tested: "Google Colab Tesla T4; training peak allocated GPU memory 3.21
 demo_video: ""
 repo_link: "https://www.kaggle.com/code/harisabid200/qwen-pakistan-pos-transaction-finetuning"
 before_after:
-  prompt: ""
-  base_output: ""
-  finetuned_output: ""
+  prompt: "100 piece charma lace mix colours"
+  base_output: |-
+    {
+     "transaction_type": "stock_receipt",
+     "items": [
+      {
+       "product_name": "Charma Lace Mix Colors",
+       "sku": null,
+       "quantity": 100,
+       "unit": "piece",
+       "variant": null,
+       "packaging_name": null,
+       "pack_size": null,
+       "pack_unit": null,
+       "quoted_rate_pkr": null,
+       "rate_basis_unit": null,
+       "rate_type": null,
+       "line_total_pkr": null
+      }
+     ],
+     "total_pkr": null,
+     "payment_method": null,
+     "settlement_status": "unknown",
+     "amount_paid_pkr": null,
+     "outstanding_balance_pkr": null,
+     "credit_terms": null,
+     "counterparty": null,
+     "counterparty_id": null,
+     "counterparty_role": null,
+     "transaction_date": null,
+     "credit_due_date": null,
+     "notes": "100 piece charma lace mix colours",
+     [captured output ended here; incomplete JSON]
+  finetuned_output: '{"transaction_type":"unknown","items":[{"product_name":"Charma Lace Mix","sku":null,"quantity":100,"unit":"piece","variant":null,"packaging_name":null,"pack_size":null,"pack_unit":null,"quoted_rate_pkr":null,"rate_basis_unit":null,"rate_type":null,"line_total_pkr":null}],"total_pkr":null,"payment_method":null,"settlement_status":"unknown","amount_paid_pkr":null,"outstanding_balance_pkr":null,"credit_terms":null,"counterparty":null,"counterparty_id":null,"counterparty_role":"unknown","transaction_date":null,"notes":null,"credit_due_date":null,"needs_confirmation":false,"clarification_questions":[]}'

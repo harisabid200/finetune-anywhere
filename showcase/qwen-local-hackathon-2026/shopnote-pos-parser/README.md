@@ -29,11 +29,51 @@ On the 101 held-out evaluation notes, the notebook reported valid JSON for 101/1
 
 ### Held-out before/after example
 
-**Still required for submission:** Paste one actual held-out evaluation input and the complete raw base-model and v2 outputs below. Use the same input for both models. Do not use a training example or invent outputs.
+The attached Kaggle run log records this same prompt before training and again after training with local-only inference. The exact prompt string is absent from the supplied train, validation, and evaluation CSVs. The raw base output was cut off in the captured log, so it is shown as captured; it is incomplete JSON. The v2 output is the full captured JSON. This demonstrates improved JSON completion, while the model still labels an ambiguous inventory note as `unknown` without asking for clarification.
 
-- Prompt: `[NEEDS REAL HELD-OUT INPUT]`
-- Base output: `[NEEDS COMPLETE RAW BASE OUTPUT]`
-- Fine-tuned output: `[NEEDS COMPLETE RAW V2 OUTPUT]`
+**Prompt:** `100 piece charma lace mix colours`
+
+**Base model (captured before fine-tuning; raw log ends here):**
+
+```text
+{
+ "transaction_type": "stock_receipt",
+ "items": [
+  {
+   "product_name": "Charma Lace Mix Colors",
+   "sku": null,
+   "quantity": 100,
+   "unit": "piece",
+   "variant": null,
+   "packaging_name": null,
+   "pack_size": null,
+   "pack_unit": null,
+   "quoted_rate_pkr": null,
+   "rate_basis_unit": null,
+   "rate_type": null,
+   "line_total_pkr": null
+  }
+ ],
+ "total_pkr": null,
+ "payment_method": null,
+ "settlement_status": "unknown",
+ "amount_paid_pkr": null,
+ "outstanding_balance_pkr": null,
+ "credit_terms": null,
+ "counterparty": null,
+ "counterparty_id": null,
+ "counterparty_role": null,
+ "transaction_date": null,
+ "credit_due_date": null,
+ "notes": "100 piece charma lace mix colours",
+ [captured output ended here; incomplete JSON]
+```
+
+**Fine-tuned model (captured after training, local-only inference):**
+
+```json
+{"transaction_type":"unknown","items":[{"product_name":"Charma Lace Mix","sku":null,"quantity":100,"unit":"piece","variant":null,"packaging_name":null,"pack_size":null,"pack_unit":null,"quoted_rate_pkr":null,"rate_basis_unit":null,"rate_type":null,"line_total_pkr":null}],"total_pkr":null,"payment_method":null,"settlement_status":"unknown","amount_paid_pkr":null,"outstanding_balance_pkr":null,"credit_terms":null,"counterparty":null,"counterparty_id":null,"counterparty_role":"unknown","transaction_date":null,"notes":null,"credit_due_date":null,"needs_confirmation":false,"clarification_questions":[]}
+```
 
 ## Run locally
 
