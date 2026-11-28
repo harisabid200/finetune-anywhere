@@ -43,7 +43,7 @@ Use `run_pos_offline.py` with an `offline_bundle/base_model` and `offline_bundle
 
 ## Additional manual checks
 
-Six owner-provided fine-tuned outputs are recorded in [`MANUAL_TESTS.md`](MANUAL_TESTS.md). The examples show credit-sale and stock-receipt extraction, and also important mistakes: the model invented supplier names in two notes and classified an electricity bill as a supplier payment. These are fine-tuned-only smoke tests, not the required same-prompt base-versus-tuned held-out comparison.
+Six owner-provided fine-tuned outputs from Colab Tesla T4 runs are recorded in [`MANUAL_TESTS.md`](MANUAL_TESTS.md). The examples show credit-sale and stock-receipt extraction, and also important mistakes: the model invented supplier names in two notes and classified an electricity bill as a supplier payment. These are fine-tuned-only smoke tests, not the required same-prompt base-versus-tuned held-out comparison.
 
 ## Model
 
