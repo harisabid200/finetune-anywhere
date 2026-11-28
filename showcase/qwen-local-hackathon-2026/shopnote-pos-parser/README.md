@@ -101,4 +101,5 @@ This is a LoRA adapter and must be loaded on top of Qwen/Qwen3-1.7B.
 
 ## Team
 
-GitHub: [@harisabid200](https://github.com/harisabid200)
+- [Haris Abid](https://github.com/harisabid200)
+- [Muhammad Waqas](https://github.com/MuhammadWaqas3)

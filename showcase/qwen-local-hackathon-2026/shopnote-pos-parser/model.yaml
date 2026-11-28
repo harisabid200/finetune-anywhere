@@ -4,6 +4,8 @@ event: "qwen-local-hackathon-2026"
 members:
   - name: "Haris Abid"
     github: "harisabid200"
+  - name: "Muhammad Waqas"
+    github: "MuhammadWaqas3"
 one_liner: "Fine-tuned Qwen turns English, Urdu, and Roman Urdu shop notes into POS transaction JSON."
 base_model: "Qwen/Qwen3-1.7B"
 training_tool: "other"
