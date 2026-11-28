@@ -1,6 +1,6 @@
 # Manual fine-tuned output examples
 
-These six outputs were provided by the project owner from Colab runs of the fine-tuned model on a Tesla T4. They are useful smoke tests, but are not paired with base-model outputs and are not claimed as the held-out evaluation comparison required by the hackathon.
+These six outputs were provided by the project owner from Colab runs of the fine-tuned model on a Tesla T4. An exact-text check found none of these full input strings in the supplied train, validation, or evaluation CSVs; this does not rule out semantically similar training examples. They are useful smoke tests, but are not paired with base-model outputs and are not claimed as the held-out evaluation comparison required by the hackathon.
 
 ## Test 1
 
