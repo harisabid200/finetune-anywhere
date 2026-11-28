@@ -1,0 +1,25 @@
+project_name: "ShopNote POS Transaction Parser"
+slug: "shopnote-pos-parser"
+event: "qwen-local-hackathon-2026"
+members:
+  - name: "Haris Abid"
+    github: "harisabid200"
+one_liner: "Fine-tuned Qwen turns English, Urdu, and Roman Urdu shop notes into POS transaction JSON."
+base_model: "Qwen/Qwen3-1.7B"
+training_tool: "other"
+training_platform: "colab"
+method: "qlora"
+dataset:
+  description: "Synthetic English, Urdu-script, and Roman Urdu shop and wholesale notes with JSON labels. No real business records were used. After duplicate-prompt removal: 819 train, 99 validation, and 101 held-out examples. The raw v2 train CSV had 869 rows."
+  size: 1019
+  link: "https://www.kaggle.com/datasets/harisabid200/new-dataset-qwen"
+model_link: "https://modelscope.ai/models/harisabid200/shopnote_pos_transaction_parser"
+quantization: "4-bit NF4 QLoRA during Colab training and T4 inference; Windows CPU script loads float32."
+runtime: "transformers"
+hardware_tested: "Google Colab Tesla T4; training peak allocated GPU memory 3.21 GiB; training time 2358.9 seconds."
+demo_video: ""
+repo_link: "https://www.kaggle.com/code/harisabid200/qwen-pakistan-pos-transaction-finetuning"
+before_after:
+  prompt: ""
+  base_output: ""
+  finetuned_output: ""
