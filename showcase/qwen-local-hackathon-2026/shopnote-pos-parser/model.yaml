@@ -19,7 +19,7 @@ model_link: "https://huggingface.co/harisabid200/shopnote-pos-transaction-parser
 quantization: "4-bit NF4 QLoRA during Colab training and T4 inference; Windows CPU script loads float32."
 runtime: "transformers"
 hardware_tested: "Google Colab Tesla T4; training peak allocated GPU memory 3.21 GiB; training time 2358.9 seconds."
-demo_video: ""
+demo_video: "https://lnkd.in/p/dCgPpkbx"
 repo_link: "https://www.kaggle.com/code/harisabid200/qwen-pakistan-pos-transaction-finetuning"
 before_after:
   prompt: "100 piece charma lace mix colours"
