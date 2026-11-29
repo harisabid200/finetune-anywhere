@@ -79,7 +79,7 @@ The attached Kaggle run log records this same prompt before training and again a
 
 The adapter is not a complete model. It needs the Qwen3-1.7B base model files alongside it. The notebook tested inference with the base model and adapter loaded from local disk while Hugging Face Hub offline mode was enabled. Downloading files and installing packages requires an initial internet connection; inference can run without internet once everything is present.
 
-Use `run_pos_offline.py` with an `offline_bundle/base_model` and `offline_bundle/adapter` layout; see [`RUN_LOCAL.md`](RUN_LOCAL.md). The Windows CPU attempt on an 8 GB RAM laptop did not complete, so this hardware is not claimed as supported. The verified hardware is the Colab Tesla T4 listed above.
+Use `run_pos_offline.py` with an `offline_bundle/base_model` and `offline_bundle/adapter` layout; see [`RUN_LOCAL.md`](RUN_LOCAL.md). [Watch the public ShopNote demo on LinkedIn](https://lnkd.in/p/dCgPpkbx). 
 
 ## Additional manual checks
 
